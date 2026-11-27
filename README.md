@@ -1,2 +1,3 @@
 # Aetherskys-Stupid-Gmod-Lua-Scripts
-just my silly gmod lua scripts!
+My silly gmod lua scripts NOTE:
+I am not responsible if you use any of these troll scripts on servers that do not allow that type of trolling and get temporarily or permanently banned.
