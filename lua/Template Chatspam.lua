@@ -1,6 +1,6 @@
 -- SETUP INSTRUCTIONS, VERY IMPORTANT!!!: The first step for you to do is edit the messages table, which has instructions 
 --  next to it already. Then, Once you are done with your messages. Put this script in your gmod lua folder, Which is normally located
--- in Steam\steamapps\common\GarrysMod\garrysmod\lua. Afterwards go into gmod and load the script by typing "lua_run_cl Template Chatspam"
+-- in Steam\steamapps\common\GarrysMod\garrysmod\lua. Afterwards go into gmod and load the script by typing "lua_openscript_cl Template Chatspam"
 -- make sure to replace template chatspam with whatever you rename this script if you do. Afterwards type toggle_chatspam in the console then your done! Enjoy!
 
 
